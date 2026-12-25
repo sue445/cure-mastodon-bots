@@ -1,0 +1,60 @@
+title: 舞台男子プリキュア
+
+characters:
+  # Dancing☆Starプリキュア
+
+  # c.f. https://twitter.com/precure_stage/status/1747272495546187986
+  - name:     キュアブレイク(黒瀬舞人)
+    birthday: 1/17
+
+  # c.f. https://twitter.com/precure_stage/status/1783873673557885416
+  - name:     キュアソウル(月宮爽々奈)
+    birthday: 4/27
+
+  # c.f. https://twitter.com/precure_stage/status/1788584715735154719
+  - name:     キュアロック(夏目颯斗)
+    birthday: 5/10
+
+  # c.f. https://x.com/precure_stage/status/1799093962864795917
+  - name:     キュアカグラ(天弦晃雅)
+    birthday: 6/8
+
+  # c.f. https://x.com/precure_stage/status/1822649175240282307
+  - name:     キュアトップ(星河楽)
+    birthday: 8/12
+
+  # c.f. https://x.com/precure_stage/status/1844392451001417999
+  - name:     鈴ノ木蛍
+    birthday: 10/11
+
+  # c.f. https://x.com/precure_stage/status/1867947662915350985
+  - name:     内海充
+    birthday: 12/15
+
+  # c.f. https://x.com/precure_stage/status/1873383473731490190
+  - name:     室井一帆
+    birthday: 12/30
+
+  # c.f. https://x.com/precure_stage/status/1939338067124359539
+  - name:     天弦総一郎
+    birthday: 6/30
+
+  # c.f. https://x.com/precure_stage/status/1956732688129560773
+  - name:     音切百合夜
+    birthday: 8/17
+  - name:     音切眠
+    birthday: 8/17
+
+  # c.f. https://x.com/precure_stage/status/1987535650803912784
+  - name:     姫沼のばら
+    birthday: 11/10
+
+  # c.f. https://x.com/precure_stage/status/2006379901155201434
+  - name:     朝吹太踊
+    birthday: 1/1
+
+  # カラフルランウェイ！プリキュア
+
+  # c.f. https://x.com/precure_stage/status/2136114697149800549
+  - name: キュアシルエット(神白彩人)
+    birthday: 12/25
