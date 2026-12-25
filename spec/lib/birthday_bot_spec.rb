@@ -17,7 +17,7 @@ describe BirthdayBot do
     end
 
     context "When birthday of nobody" do
-      let(:date) { Date.parse("2016-01-01") }
+      let(:date) { Date.parse("2016-01-02") }
 
       it { should be_nil }
     end
